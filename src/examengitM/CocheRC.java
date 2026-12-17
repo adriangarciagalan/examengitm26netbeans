@@ -59,4 +59,8 @@ public class CocheRC {
         }
         return direccion;
     }
+
+    void mostrarEstado() {
+        System.out.println("COCHE RC -> Velocidad: " + velocidad + " km/h | Dirección: " + direccion + " | Batería: " + bateria + "%");
+    }
 }
